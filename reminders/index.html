@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>রিমাইন্ডার | মনে করিয়ে দেওয়া — SP Calendar</title>
+<meta name="description" content="গুরুত্বপূর্ণ কাজের রিমাইন্ডার সেট করুন — শুধু এই ট্যাব খোলা থাকলে কাজ করে।">
+<meta name="keywords" content="রিমাইন্ডার, reminder, মনে করিয়ে দেওয়া, SP Calendar, SP Siam Ahmed project, sp siam ahmed, md siam, md siam project, nlith agency">
+<link rel="canonical" href="https://sp-calendar-bd.netlify.app/reminders/">
+<meta property="og:title" content="রিমাইন্ডার | মনে করিয়ে দেওয়া — SP Calendar">
+<meta property="og:description" content="গুরুত্বপূর্ণ কাজের রিমাইন্ডার সেট করুন — শুধু এই ট্যাব খোলা থাকলে কাজ করে।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sp-calendar-bd.netlify.app/reminders/">
+<meta property="og:site_name" content="SP Calendar">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"রিমাইন্ডার | মনে করিয়ে দেওয়া — SP Calendar","description":"গুরুত্বপূর্ণ কাজের রিমাইন্ডার সেট করুন — শুধু এই ট্যাব খোলা থাকলে কাজ করে।","url":"https://sp-calendar-bd.netlify.app/reminders/","inLanguage":"bn","author":{"@type":"Person","name":"SP Siam Ahmed","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"Nlith Agency","url":"https://nlith-agency.netlify.app/"}}}</script>
+<link rel="stylesheet" href="/assets/css/style.css">
+
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">SP</div><div><b>SP Calendar</b><span>বাংলা · হিজরি · ছুটি</span></div></div>
+  <nav class="nav"><a href="/" class="">🏠 হোম</a><a href="/calendar/" class="">📅 ক্যালেন্ডার</a><a href="/bangla-calendar/" class="">🌾 বাংলা ক্যালেন্ডার</a><a href="/hijri-calendar/" class="">🌙 হিজরি ক্যালেন্ডার</a><a href="/holidays/" class="">🎉 ছুটির দিন</a><a href="/international-days/" class="">🌍 আন্তর্জাতিক দিবস</a><a href="/events/" class="">📌 ইভেন্ট</a><a href="/reminders/" class="active">⏰ রিমাইন্ডার</a><a href="/date-calculator/" class="">🧮 তারিখ হিসাব</a><a href="/age-calculator/" class="">🎂 বয়স হিসাব</a><a href="/countdown/" class="">⏳ কাউন্টডাউন</a><a href="/world-clock/" class="">🕐 বিশ্ব ঘড়ি</a><a href="/about/" class="">ℹ️ আমাদের সম্পর্কে</a><a href="/contact/" class="">✉️ যোগাযোগ</a><a href="/developer/" class="">👨‍💻 ডেভেলপার</a></nav>
+</aside>
+<div class="main">
+  <div class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="মেনু">☰</button>
+    <div class="search"><input id="siteSearch" type="search" placeholder="খুঁজুন… যেমন: ঈদ, পহেলা বৈশাখ, কাউন্টডাউন" autocomplete="off"><div class="search-list" id="searchResults"></div></div>
+    <button class="icon-btn" id="darkBtn" aria-label="ডার্ক মোড">🌙</button>
+  </div>
+  <div class="content">
+    <div class="crumbs">হোম / রিমাইন্ডার</div>
+    <h1>রিমাইন্ডার</h1>
+    <div class="note"><strong>সীমাবদ্ধতা:</strong> রিমাইন্ডার শুধু এই ট্যাব খোলা থাকলে কাজ করে। ট্যাব বা ব্রাউজার বন্ধ থাকলে কোনো নোটিফিকেশন আসবে না — এটি কোনো ব্যাকগ্রাউন্ড অ্যাপ নয়।</div>
+<div class="card"><h2>রিমাইন্ডার যোগ করুন</h2>
+<form id="reminderForm"><div class="row"><div><label>কী মনে করিয়ে দেবো?</label><input id="rmTitle" required placeholder="যেমন: বিল দেওয়া"></div>
+<div><label>কখন?</label><input id="rmWhen" type="datetime-local" required></div></div>
+<p><button class="btn" type="submit">রিমাইন্ডার সেট করুন</button></p></form></div>
+<div class="card"><h2>আমার রিমাইন্ডার</h2><ul class="list" id="reminderList"></ul></div>
+  </div>
+  <footer class="site">
+    <p>Project by <a href="https://nlith-agency.netlify.app/">Nlith Agency</a> · Developer: <a href="/developer/">SP Siam Ahmed, CEO Nlith Agency</a></p>
+    <p class="small">SP Calendar — বাংলা, হিজরি ও ইংরেজি ক্যালেন্ডার, ছুটির দিন ও আন্তর্জাতিক দিবস। হিজরি তারিখ তালিকাভিত্তিক ও আনুমানিক।</p>
+  </footer>
+</div>
+</div>
+<script>window.SPC_HOLIDAYS={"2026-01-17": "শবে মেরাজ", "2026-02-04": "শবে বরাত", "2026-02-21": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস", "2026-03-17": "শবে কদর", "2026-03-19": "ঈদুল ফিতর উপলক্ষে ছুটি", "2026-03-20": "জুমাতুল বিদা", "2026-03-21": "ঈদুল ফিতর", "2026-03-22": "ঈদুল ফিতর (২য় দিন)", "2026-03-23": "ঈদুল ফিতর (৩য় দিন)", "2026-03-26": "স্বাধীনতা ও জাতীয় দিবস", "2026-04-14": "পহেলা বৈশাখ (বাংলা নববর্ষ)", "2026-05-01": "মে দিবস ও বুদ্ধ পূর্ণিমা", "2026-05-26": "ঈদুল আজহা উপলক্ষে ছুটি", "2026-05-27": "ঈদুল আজহা উপলক্ষে ছুটি", "2026-05-28": "ঈদুল আজহা", "2026-05-29": "ঈদুল আজহা (২য় দিন)", "2026-05-30": "ঈদুল আজহা (৩য় দিন)", "2026-05-31": "ঈদুল আজহা উপলক্ষে ছুটি", "2026-06-26": "আশুরা", "2026-08-05": "জুলাই গণঅভ্যুত্থান দিবস", "2026-08-26": "ঈদে মিলাদুন্নবী (সা.)", "2026-09-04": "জন্মাষ্টমী", "2026-10-20": "দুর্গাপূজা (মহানবমী)", "2026-10-21": "দুর্গাপূজা (বিজয়া দশমী)", "2026-12-16": "বিজয় দিবস", "2026-12-25": "বড়দিন (যিশু খ্রিস্টের জন্মদিন)"};</script>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>
